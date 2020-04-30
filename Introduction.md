@@ -1,3 +1,3 @@
 ## Introduction
 
-This repository implements a simple controller for watching Foo resources as defined with a SampleModule.
+This repository is to show the code document.
